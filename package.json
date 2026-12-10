@@ -1,0 +1,36 @@
+{
+  "name": "tsender-prac",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "anvil": "anvil --load-state tsender-deployed.json",
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "test:unit": "vitest"
+  },
+  "dependencies": {
+    "@rainbow-me/rainbowkit": "2.2.4",
+    "@tanstack/react-query": "^5.102.8",
+    "@wagmi/core": "^2.22.1",
+    "next": "16.3.4",
+    "react": "19.3.0",
+    "react-dom": "19.3.0",
+    "react-icons": "^5.7.0",
+    "viem": "~2.56.3",
+    "wagmi": "^2.19.5"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4",
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "babel-plugin-react-compiler": "1.0.0",
+    "jsdom": "^30.1.1",
+    "tailwindcss": "^4",
+    "typescript": "^5",
+    "vite-tsconfig-paths": "^6.1.1",
+    "vitest": "^5.0.1"
+  },
+  "packageManager": "pnpm@11.13.0"
+}
